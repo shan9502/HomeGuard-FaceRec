@@ -2,6 +2,8 @@
 
 A lightweight, open-source face recognition system perfect for home security, small shops, or DIY hobbyists. It turns any webcam or RTSP IP camera feed into a smart sentry that automatically detects faces, matches them against a local watchlist, and records highly efficient evidence video clips.
 
+![HomeGuard-FaceRec Interface](docs/ui_sample.png)
+
 ## Features
 
 - ⚡ **Real-Time Offline Recognition**: Uses InsightFace/ArcFace-compatible models for local face detection and recognition. Processing can run entirely on your own machine without requiring a cloud recognition service.
