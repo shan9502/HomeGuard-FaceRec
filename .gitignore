@@ -1,6 +1,6 @@
 env/
-*.md
 *.pyc
+plans
 backend/data
 backend/evidence
 backend/models
