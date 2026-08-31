@@ -1,0 +1,29 @@
+# Core
+fastapi==0.111.1
+uvicorn[standard]==0.30.1
+websockets==12.0
+python-multipart==0.0.9
+
+# Face Recognition
+# insightface==0.7.3
+# onnxruntime-gpu==1.18.0
+insightface==1.0.1
+onnxruntime==1.29.0
+
+# Computer Vision
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# FAISS (GPU build if available, fall back to CPU)
+# Install via: pip install faiss-gpu  OR  pip install faiss-cpu
+faiss-cpu==1.8.0
+
+# Utilities
+Pillow==10.3.0
+scipy==1.13.1
+psutil==6.0.0
+aiofiles==23.2.1
+
+# Data validation
+pydantic==2.7.4
+pydantic-settings==2.3.4

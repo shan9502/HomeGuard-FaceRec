@@ -1,0 +1,6 @@
+/* App.css — Global overrides (most styles are in index.css) */
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}

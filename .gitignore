@@ -1,0 +1,8 @@
+env/
+*.md
+*.pyc
+backend/data
+backend/evidence
+backend/models
+frontend/node_modules
+node_modules/
